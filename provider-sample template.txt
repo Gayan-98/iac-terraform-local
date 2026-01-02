@@ -1,0 +1,18 @@
+terraform {
+  required_providers {
+    local = {
+        source = "value"
+        version = "value"
+    }
+
+    aws ={
+        source = "value"
+        version = "value"
+    }
+
+    azurm ={
+        source = "value"
+        value =""
+    }
+  }
+}
